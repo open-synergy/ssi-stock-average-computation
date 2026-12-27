@@ -333,6 +333,13 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_stock_average_computation
+#: model:ir.model.fields,help:ssi_stock_average_computation.field_stock_average_computation__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_stock_average_computation
 #: model:ir.model.fields,field_description:ssi_stock_average_computation.field_product_product__id
 #: model:ir.model.fields,field_description:ssi_stock_average_computation.field_stock_average_computation__id
 #: model:ir.model.fields,field_description:ssi_stock_average_computation.field_stock_average_computation_detail__id
@@ -588,6 +595,16 @@ msgstr ""
 #. module: ssi_stock_average_computation
 #: model:ir.model.fields,field_description:ssi_stock_average_computation.field_stock_average_computation_detail__outgoing_transit_stock_move_ids
 msgid "Outgoing Transit Stock Moves"
+msgstr ""
+
+#. module: ssi_stock_average_computation
+#: model:ir.model.fields,help:ssi_stock_average_computation.field_stock_average_computation__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_stock_average_computation
@@ -907,4 +924,14 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_stock_average_computation.field_stock_average_computation__website_message_ids
 #: model:ir.model.fields,help:ssi_stock_average_computation.field_stock_average_computation_type__website_message_ids
 msgid "Website communication history"
+msgstr ""
+
+#. module: ssi_stock_average_computation
+#: model:ir.model.fields,help:ssi_stock_average_computation.field_stock_average_computation__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
